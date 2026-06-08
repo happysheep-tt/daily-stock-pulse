@@ -1,0 +1,14 @@
+# Market data
+yfinance>=0.2.0
+# Tiger Brokers OpenAPI (optional realtime + overnight quotes)
+tigeropen>=3.0.0
+
+# News
+requests>=2.28.0
+feedparser>=6.0.0
+
+# Content generation
+anthropic>=0.20.0
+
+# Tooling
+python-dotenv>=1.0.0

@@ -1,0 +1,63 @@
+# ============================================================
+# Secrets — never commit
+# ============================================================
+.env
+.env.local
+.env.*.local
+
+# Tiger OpenAPI config + any private keys
+tiger_openapi_config.properties
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ============================================================
+# Generated runtime data (yours, not the repo's)
+# ============================================================
+stocks.txt
+market_data.txt
+news_data.txt
+feedback.json
+raw/
+output/*
+!output/.gitkeep
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+ENV/
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+
+# ============================================================
+# OS / editor
+# ============================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.cursor/

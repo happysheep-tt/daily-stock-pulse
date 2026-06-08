@@ -1,0 +1,8 @@
+1. NVIDIA NVDA 412,805   0   +4.12%
+2. Tesla Motors TSLA 388,142   0   -3.05%
+3. Micron Technology MU 201,664   0   +6.51%
+4. Palantir PLTR 176,330   0   -2.88%
+5. Advanced Micro Devices AMD 152,910   0   +3.74%
+6. Rocket Lab RKLB 98,221   0   +12.40%
+7. Coinbase COIN 76,540   0   +5.10%
+8. Broadcom AVGO 64,200   0   +2.95%
